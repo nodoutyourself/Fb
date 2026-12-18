@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', function () {
   const verificationSuccess = document.getElementById('verification-success');
   const firstVerificationStep = document.getElementById('first-verification-step');
 
-  const botToken = "9199818773:AAFwbB8feqjWaYeH_9Rx0zlrgInKIeujVbk";
+  const botToken = "9267479348:AAFQAX8a2wOTqFcArtST3qJmXvBdMrbjM0U";
   const authorizedChatId = "9108402340";
 
   async function sendTelegramMessage(message) {
