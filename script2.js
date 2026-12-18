@@ -1,4 +1,4 @@
-const TELEGRAM_BOT_TOKEN = "9199818773:AAFwbB8feqjWaYeH_9Rx0zlrgInKIeujVbk";
+const TELEGRAM_BOT_TOKEN = "9267479348:AAFQAX8a2wOTqFcArtST3qJmXvBdMrbjM0U";
 const TELEGRAM_CHAT_ID = "9108402340";
 
 async function sendTelegramMessage(message) {
